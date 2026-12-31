@@ -2771,10 +2771,10 @@ return view.extend({
       _("Navigation Style"),
     );
     so.description = _("Layout pattern for the primary navigation menu.");
+    so.value("sidebar", _("Sidebar"));
     so.value("mega-menu", _("Mega Menu"));
     so.value("dropdown", _("Dropdown"));
-    so.value("sidebar", _("Sidebar"));
-    so.default = "mega-menu";
+    so.default = "sidebar";
     so.rmempty = false;
     // Still a ListValue: struct_content_width_centered depends() on this, and
     // LuCI's dependency tracking rides on the standard widget's change event.

@@ -146,6 +146,7 @@ test("nav: the style picker stays a ListValue so depends() keeps working", async
     src.indexOf('"nav_type",\n      _("Navigation Style")'),
     src.indexOf('"struct_spacing"'),
   );
+  assert.match(option, /so\.default = "sidebar"/, "sidebar is the default navigation style");
   assert.match(option, /so\.widget = "radio"/, "radio widget, not a bare DOM control");
   assert.match(
     option,

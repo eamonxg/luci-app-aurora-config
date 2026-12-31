@@ -49,7 +49,7 @@ const SWATCH_KEYS = ["bg", "surface", "text", "brand"];
 // LuCI cache-busts the resources it `require`s itself; this fetch is ours, so
 // it has to carry its own stamp. Same reason theme.js appends
 // ?v=TOKENS_ENGINE_VERSION to the token engine.
-const PRESETS_VERSION = "97884ace";
+const PRESETS_VERSION = "6dccf722";
 
 // Filenames the theme package itself ships into
 // /www/luci-static/aurora/images. Nothing under one of these names is ever
@@ -1613,7 +1613,7 @@ return view.extend({
       // every preview draws the configuration's own nav_type and this is read
       // by the publish panel alone -- the preview and manifest of what YOUR
       // configuration would look like in the store.
-      navType: uci.get("aurora", "theme", "nav_type") || "mega-menu",
+      navType: uci.get("aurora", "theme", "nav_type") || "sidebar",
       // 会随这份配置一起上传的自定义字体([{slot,family,size}])。rpcd 用的是
       // build_share_payload 打包时的同一个判断,所以发布面板上写着要发什么,
       // 线路上发的就是什么。名册预设不在其中 —— 接收端自己去下载。

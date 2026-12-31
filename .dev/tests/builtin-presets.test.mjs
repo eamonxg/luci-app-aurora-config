@@ -179,6 +179,11 @@ const SPACING_STOPS = ["0.2rem", "0.25rem", "0.3rem"];
 
 test("spacing stays on its three stops, and the loose one avoids the sidebar", () => {
   assert.equal(
+    structOf("default").nav_type,
+    "sidebar",
+    "the default preset ships sidebar navigation",
+  );
+  assert.equal(
     structOf("default").struct_spacing,
     "0.25rem",
     "the default preset ships the middle stop",

@@ -381,7 +381,11 @@ test("gallery view: nav_type reaches the preview instead of being swallowed", as
     /const buildDuo = \(palette, opts\) => themePreview\.buildDuo\(palette, opts\)/,
     "buildDuo wrapper must forward opts",
   );
-  assert.match(src, /uci\.get\("aurora", "theme", "nav_type"\)/, "current nav_type not read");
+  assert.match(
+    src,
+    /uci\.get\("aurora", "theme", "nav_type"\) \|\| "sidebar"/,
+    "current nav_type not read with sidebar fallback",
+  );
   // 曾经叫 payloadNav,只看得到详情 payload,所以社区卡片一律画顶栏。
   // 列表行现在带 preview.layout,navOf 两种形状都读。
   assert.match(src, /const navOf = /, "nav_type helper missing");
